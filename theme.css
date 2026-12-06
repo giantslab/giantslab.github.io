@@ -1,0 +1,136 @@
+/* Theme toggle button (both modes) */
+.theme-toggle {
+  background: none;
+  border: 1.5px solid #c7d2e3;
+  border-radius: 999px;
+  color: #374151;
+  font-size: 0.95rem;
+  line-height: 1;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  padding: 0;
+  align-self: center;
+}
+.theme-toggle:hover { border-color: #1a73e8; color: #1a73e8; }
+
+/* Dark mode: Windows-like dark grey surfaces */
+html[data-theme="dark"] { color-scheme: dark; }
+html[data-theme="dark"] body { background: #1b1b1f; color: #e3e5e8; }
+
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .page-header,
+html[data-theme="dark"] .profile-hero,
+html[data-theme="dark"] .section-card {
+  background: #26272b;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+}
+html[data-theme="dark"] .pub-item,
+html[data-theme="dark"] .patent-item,
+html[data-theme="dark"] .presentation-item,
+html[data-theme="dark"] .outreach-item,
+html[data-theme="dark"] .pub-card-vertical {
+  background: #26272b;
+  border-color: #3a3c42;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+html[data-theme="dark"] .pub-item,
+html[data-theme="dark"] .patent-item,
+html[data-theme="dark"] .presentation-item,
+html[data-theme="dark"] .outreach-item { border-left-color: #4c9aff; }
+html[data-theme="dark"] .award-item,
+html[data-theme="dark"] .contact-box { background: #2c2d32; border-color: #3a3c42; }
+html[data-theme="dark"] .award-item { border-left-color: #4c9aff; }
+
+html[data-theme="dark"] .site-header {
+  background: rgba(32, 33, 36, 0.92);
+  border-bottom-color: #34363b;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+}
+html[data-theme="dark"] .site-nav a,
+html[data-theme="dark"] .contact-box p,
+html[data-theme="dark"] .contact-box a,
+html[data-theme="dark"] .timeline-sub,
+html[data-theme="dark"] .patent-inventors,
+html[data-theme="dark"] .presentation-venue,
+html[data-theme="dark"] .outreach-outlet { color: #c9ccd1; }
+
+/* Headings / titles */
+html[data-theme="dark"] .pub-title,
+html[data-theme="dark"] .pub-card-title,
+html[data-theme="dark"] .patent-title,
+html[data-theme="dark"] .presentation-title,
+html[data-theme="dark"] .outreach-title,
+html[data-theme="dark"] .mini-title,
+html[data-theme="dark"] .timeline-head,
+html[data-theme="dark"] .section-card h2,
+html[data-theme="dark"] .award-title { color: #f1f2f4; }
+
+/* Secondary text */
+html[data-theme="dark"] .subtitle,
+html[data-theme="dark"] .footer,
+html[data-theme="dark"] .pub-ref,
+html[data-theme="dark"] .pub-card-authors,
+html[data-theme="dark"] .pub-card-journal,
+html[data-theme="dark"] .page-header p,
+html[data-theme="dark"] .title-en,
+html[data-theme="dark"] .award-meta,
+html[data-theme="dark"] .pub-note,
+html[data-theme="dark"] .patent-id,
+html[data-theme="dark"] .outreach-note { color: #a3a8b0; }
+
+/* Accent blue, brighter for dark backgrounds */
+html[data-theme="dark"] a,
+html[data-theme="dark"] .site-logo,
+html[data-theme="dark"] .author-highlight,
+html[data-theme="dark"] .site-nav a:hover,
+html[data-theme="dark"] .site-nav a.active,
+html[data-theme="dark"] .section-link:hover,
+html[data-theme="dark"] .contact-box a:hover,
+html[data-theme="dark"] .id-line a,
+html[data-theme="dark"] .outreach-note a { color: #6aaeff; }
+html[data-theme="dark"] .card-link,
+html[data-theme="dark"] .section-link,
+html[data-theme="dark"] .pub-card-link,
+html[data-theme="dark"] .pub-card-link:hover { color: inherit; }
+
+/* Buttons */
+html[data-theme="dark"] .pub-button,
+html[data-theme="dark"] .section-button,
+html[data-theme="dark"] .pub-nav {
+  background: #26272b;
+  border-color: #6aaeff;
+  color: #6aaeff;
+}
+html[data-theme="dark"] .pub-nav { border-color: #3a3c42; box-shadow: 0 6px 16px rgba(0,0,0,0.4); }
+html[data-theme="dark"] .pub-button:hover,
+html[data-theme="dark"] .section-button:hover,
+html[data-theme="dark"] .pub-nav:hover { background: #1f3350; }
+html[data-theme="dark"] .pub-button.secondary { border-color: #4a4d55; color: #c9ccd1; }
+html[data-theme="dark"] .pub-button.secondary:hover { background: #303237; }
+
+html[data-theme="dark"] .filter-button { background: #26272b; border-color: #4a4d55; color: #c9ccd1; }
+html[data-theme="dark"] .filter-button:hover { background: #1f3350; border-color: #6aaeff; color: #6aaeff; }
+html[data-theme="dark"] .filter-button.active { background: #1a73e8; border-color: #1a73e8; color: #fff; }
+
+/* Badges and tags */
+html[data-theme="dark"] .tag { background: #1f3350; color: #a9cbff; }
+html[data-theme="dark"] .badge-journal,
+html[data-theme="dark"] .badge-type,
+html[data-theme="dark"] .badge-poster { background: #1f3350; color: #8cbcff; }
+html[data-theme="dark"] .badge-year,
+html[data-theme="dark"] .badge-date { background: #34363b; color: #c9ccd1; }
+html[data-theme="dark"] .badge-role-first,
+html[data-theme="dark"] .badge-oral { background: #1d3a2a; color: #7fd6a0; }
+html[data-theme="dark"] .badge-role-co,
+html[data-theme="dark"] .badge-invited { background: #42301d; color: #f0b07a; }
+html[data-theme="dark"] .badge-role-corr { background: #33284a; color: #c3a8ff; }
+
+/* Figures keep a light backdrop so white-background images do not glare as boxes */
+html[data-theme="dark"] .pub-card-image-wrap { background: #ffffff; border-bottom-color: #3a3c42; }
+html[data-theme="dark"] .profile-photo { border-color: #3a3c42; background: #2c2d32; }
+html[data-theme="dark"] .pub-carousel { scrollbar-color: #4a4d55 transparent; }
+html[data-theme="dark"] .pub-carousel::-webkit-scrollbar-thumb { background: #4a4d55; }
+
+html[data-theme="dark"] .theme-toggle { border-color: #4a4d55; color: #e3e5e8; }
+html[data-theme="dark"] .theme-toggle:hover { border-color: #6aaeff; color: #6aaeff; }
